@@ -1,0 +1,33 @@
+[project]
+name = "myblog-backend"
+version = "0.1.0"
+description = "FastAPI backend for MyBlog"
+authors = [
+    { name = "Will", email = "will@example.com" }
+]
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sqlmodel",
+    "python-jose[cryptography]",
+    "passlib[bcrypt]",
+    "python-multipart",
+    "pydantic-settings",
+    "pydantic[email]",
+]
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.black]
+line-length = 88
+target-version = ['py314']
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3

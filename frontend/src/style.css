@@ -1,0 +1,134 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #333;
+  background-color: #f0f2f5; /* 稍微加深背景色，使主体更突出 */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* 防止滚动条出现时页面宽度抖动 */
+  scrollbar-gutter: stable;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  /* 添加极简的网格背景，增加质感 */
+  background-image: radial-gradient(#d1d5db 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+  overflow-x: hidden;
+}
+
+#app {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border-left: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+}
+
+.container {
+  width: 100%;
+  padding: 2rem;
+  flex: 1;
+  /* 确保容器宽度稳定 */
+  min-width: 0;
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+a {
+  font-weight: 500;
+  color: #42b983;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  border-radius: 4px;
+  border: 1px solid #42b983;
+  padding: 0.5em 1em;
+  font-size: 1em;
+  font-weight: 500;
+  background-color: #42b983;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #3aa876;
+  border-color: #3aa876;
+}
+
+button.secondary {
+  background-color: transparent;
+  color: #42b983;
+}
+
+button.danger {
+  background-color: #e74c3c;
+  border-color: #e74c3c;
+}
+
+button.danger:hover {
+  background-color: #c0392b;
+  border-color: #c0392b;
+}
+
+button.small {
+  padding: 0.25em 0.5em;
+  font-size: 0.85em;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #2c3e50;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #42b983;
+  box-shadow: 0 0 0 3px rgba(66, 185, 131, 0.1);
+}
+

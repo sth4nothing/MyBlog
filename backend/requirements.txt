@@ -1,0 +1,11 @@
+--index-url http://mirrors.aliyun.com/pypi/simple/
+--trusted-host mirrors.aliyun.com
+fastapi
+uvicorn[standard]
+sqlmodel
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt<4.0
+python-multipart
+pydantic-settings
+pydantic[email]
